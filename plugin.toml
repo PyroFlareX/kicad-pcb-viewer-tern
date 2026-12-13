@@ -1,0 +1,13 @@
+schema = 1
+id = "kicad"
+name = "KiCad PCB Viewer"
+description = "Watch saved KiCad layouts in a native Tern pane, with copper layer toggles and PNG export."
+version = "0.1.0"
+host = "host.luau"
+window = "window.luau"
+
+[[blocks]]
+id = "pcb"
+title = "PCB routing"
+files = ["*.kicad_pcb"]
+palette = false
